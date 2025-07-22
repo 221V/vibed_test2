@@ -1,0 +1,16 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/vtest2
+vtest2.so
+vtest2.dylib
+vtest2.dll
+vtest2.a
+vtest2.lib
+vtest2-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
