@@ -1,14 +1,28 @@
 
 import std.stdio;
+
+/*
+// test1
 import std.concurrency : spawn;
 import core.time : Duration, dur;
-import core.thread;
+import core.thread : Thread;
 
 import test1 : test1_spawner;
+*/
+
+
+// test2
+import std.concurrency : spawn;
+import core.time : Duration, dur;
+import core.thread : Thread;
+
+import test2 : test2_spawner;
+
 
 
 void main(){
-  spawn(&test1_spawner);
+  //spawn(&test1_spawner); // test1 run
+  spawn(&test2_spawner); // test2 run
   
   Thread.sleep(dur!"seconds"(125));
   
