@@ -2,6 +2,7 @@
 alias uint8  = ubyte;
 
 import std.stdio;
+//import std.parallelism : defaultPoolThreads;
 import std.concurrency : spawn;
 import core.time : Duration, dur;
 import core.thread;
@@ -30,7 +31,7 @@ void test1_spawner(){
 
 
 /*
-// 1 OS process, 10 threads
+// 10 threads (10 OS processes ?) - but with problem for 100_000 threads - but only on one CPU core (
 
 > make run
 ./vtest2

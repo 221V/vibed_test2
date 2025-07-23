@@ -83,7 +83,7 @@ void test2_spawner(){
 
 
 /*
-// message passing
+// message passing - async send
 
 > make run
 ./vtest2
