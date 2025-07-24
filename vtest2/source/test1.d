@@ -1,8 +1,5 @@
 
-// todo test   https://dlang.org/phobos/std_parallelism.html
 // https://git.4dev.win/221V/vibed_test2/src/4d2bd29ff6d5199507146a14f0ce07d863c776f2/vtest2/source/app.d
-// https://chat.qwen.ai/c/5cfd2bc3-66eb-4ca5-a2cd-7126e99e4dc4
-// https://vibed.org/api/vibe.core.channel/
 
 alias uint8  = ubyte;
 alias uint64 = ulong;
