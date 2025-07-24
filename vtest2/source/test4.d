@@ -59,7 +59,8 @@ void test4_spawner(){
   }
   */
   
-  int[] ints = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+  //int[] ints = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+  int[] ints = [1, 2, 3, 4, 5];
   
   foreach(i, ref num; parallel(ints)){
     test4_worker(num);
@@ -72,7 +73,8 @@ void test4_spawner(){
 
 > make run
 ./vtest2
-// 21 threads
+// 21 threads for 10 elems
+// 21 threads for 5 elems too
 // writeln locking
 
 */
