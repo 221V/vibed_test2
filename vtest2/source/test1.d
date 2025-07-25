@@ -48,7 +48,7 @@ void test1_spawner(){
   //uint8 i = 10; // 10 = 1.8 Mb RAM // 255 = 2.9 Mb RAM // 1000 = 6.1 Mb RAM // 10_000 = 47.9 Mb RAM // 100_000 = 180.3 -> 434.4 Mb RAM ,, 161.8 -> 607.7 Mb RAM
   //int i = 100_000; // fails
   //int i = 30_000;
-  int i = 10;
+  int i = 10; // 11 threads - OS processes
   //int i = 35_000; // fails
   
   /**/
