@@ -32,19 +32,26 @@ import test3 : test3_spawner;
 */
 
 
-/**/
+/*
 // test4
 import std.concurrency : spawn;
 
 import test4 : test4_spawner;
-/**/
+*/
+
+
+// test5
+import std.concurrency : spawn;
+
+import test5 : test5_spawner;
 
 
 void main(){
   //spawn(&test1_spawner); // test1 run
   //spawn(&test2_spawner); // test2 run
   //spawn(&test3_spawner); // test3 run
-  spawn(&test4_spawner); // test4 run
+  //spawn(&test4_spawner); // test4 run
+  spawn(&test5_spawner); // test5 run
   
   //Thread.sleep(dur!"seconds"(125));
   //Thread.sleep(dur!"seconds"(3));
