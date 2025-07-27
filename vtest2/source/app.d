@@ -47,10 +47,17 @@ import test5 : test5_spawner;
 */
 
 
+/*
 // test6
 import std.concurrency : spawn;
 
 import test6 : test6_spawner;
+*/
+
+// test7
+import std.concurrency : spawn;
+
+import test7 : test7_spawner;
 
 
 void main(){
@@ -59,7 +66,8 @@ void main(){
   //spawn(&test3_spawner); // test3 run
   //spawn(&test4_spawner); // test4 run
   //spawn(&test5_spawner); // test5 run
-  spawn(&test6_spawner); // test6 run
+  //spawn(&test6_spawner); // test6 run
+  spawn(&test7_spawner); // test7 run
   
   //Thread.sleep(dur!"seconds"(125));
   //Thread.sleep(dur!"seconds"(3));
