@@ -18,8 +18,12 @@ void foo(){
 
 void test5_spawner(){
   auto f = new Fiber(&foo);
-  f.call(); // Hello
-  f.call(); // World
+  //f.call(); // Hello
+  //f.call(); // World
+  
+  while(f.state != Fiber.State.TERM){
+    f.call();
+  }
 }
 
 /*
